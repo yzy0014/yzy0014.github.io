@@ -102,16 +102,13 @@ analytics:
 # Site Author
 author:
   name             : "Yuan Yuan"
-  avatar           : "/assets/avatar_v4.jpg"
+  avatar           : "/assets/avatar_v5.jpg"
   bio              : "Ph.D. in Statistics"
   location         : "San Francisco Bay Area"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"
       url: "mailto:psychology.yuan@gmail.com"
-    - label: "LinkedIn"
-      icon: "fas fa-fw fa-link"
-      url: "https://www.linkedin.com/in/yuan-y-13b80652/"
     - label: "Twitter"
       icon: "fab fa-fw fa-twitter-square"
       # url: "https://twitter.com/"
@@ -121,12 +118,6 @@ author:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/yzy0014"
-    - label: "Department of Math & Statistics"
-      icon: "fas fa-fw fa-link"
-      url: "https://www.auburn.edu/cosam/departments/math/"
-    - label: "Auburn University"
-      icon: "fas fa-fw fa-link"
-      url: "https://www.auburn.edu/"
 
 # Site Footer
 footer:
