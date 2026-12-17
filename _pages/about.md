@@ -12,8 +12,8 @@ spacing: single
 
 <div style="font-family:Times New Roman; font-size:0.75em;">
 
-<p style="font-size:1.15em; line-height:1.6; color:#222;">
-I am a computational scientist and statistician studying the patterns behind how humans and machines behave, drawing on statistics, neuroscience, behavioral science, and artificial intelligence.
+<p style="line-height:1.6; color:#222;">
+I am a computational scientist and statistician examining the patterns behind how humans and machines behave, drawing on statistics, neuroscience, behavioral science, and artificial intelligence.
 </p>
 
 <p style="line-height:1.6; color:#333;">
